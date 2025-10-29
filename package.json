@@ -1,4 +1,8 @@
 {
+<<<<<<< HEAD
+  "dependencies": {
+    "react": "^19.2.0"
+=======
   "name": "my-app",
   "version": "0.1.0",
   "private": true,
@@ -39,5 +43,6 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+>>>>>>> 9674dc32d46d97b2d79ec2cb59039affc3dbca37
   }
 }
